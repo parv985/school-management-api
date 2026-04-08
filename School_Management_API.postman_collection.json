@@ -1,0 +1,67 @@
+{
+	"info": {
+		"_postman_id": "184b2c28-98e9-4e0d-b2b7-1c1a93108c4e",
+		"name": "School Management API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Add School",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"name\": \"Greenwood High\",\n    \"address\": \"123 Education Lane\",\n    \"latitude\": 28.535517,\n    \"longitude\": 77.391029\n}"
+				},
+				"url": {
+					"raw": "http://localhost:3000/addSchool",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"addSchool"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "List Schools",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/listSchools?latitude=28.5355&longitude=77.3910",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"listSchools"
+					],
+					"query": [
+						{
+							"key": "latitude",
+							"value": "28.5355"
+						},
+						{
+							"key": "longitude",
+							"value": "77.3910"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
